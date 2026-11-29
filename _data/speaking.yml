@@ -2,6 +2,19 @@
 # kind: Conference session, Bootcamp, Training, Panel, Webinar or Keynote
 # url: main link for the title. links: extra links shown under the entry (slides, recording, photos)
 
+- date: Dec 14, 2026
+  title: Understanding the Media eXchange Layer
+  kind: Panel
+  event: "2026 SVG Summit · Live Production Workshop"
+  place: New York Hilton Midtown, New York, NY
+  note: "Upcoming. Panelist, alongside AWS, CBC/Radio-Canada and Imagine Communications, in a session moderated by Versant Media, on the Media eXchange Layer (MXL) for live sports production."
+  url: https://events.sportsvideo.org/2026-svg-summit/live-production-workshop/
+  links:
+    - label: Workshop agenda
+      url: https://events.sportsvideo.org/2026-svg-summit/live-production-workshop/
+    - label: SVG Summit
+      url: https://events.sportsvideo.org/2026-svg-summit/
+
 - date: Nov 2026
   title: SMPTE ST 2110 Best Practices
   kind: Training
