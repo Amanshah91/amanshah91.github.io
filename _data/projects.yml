@@ -1,0 +1,34 @@
+# Project case studies on the home page. Customers stay unnamed.
+# Fields: tag, scale, title, problem, role, decision, result
+
+- tag: ST 2110
+  scale: about 1,000 switches
+  title: National broadcast news headquarters
+  problem: Uncompressed live video over IP needs lossless multicast and precise timing across an entire facility. At this scale, any packet loss, congestion or timing drift is visible on air during national broadcasts.
+  role: Arista's lead network architect for the media network, the data center and the campus, leading daily design reviews with the customer's broadcast engineering team.
+  decision: Separate red and blue networks under SMPTE ST 2022-7 for hitless failover, with PTP timing distribution and multicast designed for the whole facility.
+  result: The network carries the broadcaster's flagship national news programs every day, across studios, control rooms, graphics rooms and podcast studios.
+
+- tag: SDI to IP
+  scale: 24/7 live news
+  title: Cable news move from SDI to IP
+  problem: A 24/7 live news operation had to move production from SDI to SMPTE ST 2110 with little to no impact on air, and the new IP systems had to be as reliable as the SDI they replaced.
+  role: Arista's lead network architect for the migration, designing the IP media network and its integration with existing systems through planning and cutover.
+  decision: Run the network as code. A CI/CD pipeline uses NetBox as the source of truth, Ansible and CloudVision to generate and deploy configuration, and Batfish to validate every change before it reaches production.
+  result: Studios are now reconfigured in software instead of by rewiring. The first IP studios carried the network's 2024 U.S. presidential election coverage.
+
+- tag: Optical · 400G
+  scale: 30 ballparks
+  title: Sports network headquarters and league venues
+  problem: Live production between a new headquarters and the league's core sites needs very high bandwidth, low latency and redundancy over metro distances, and replay feeds must arrive reliably from 30 venues during live games.
+  role: Designed the DWDM optical transport, and serve as lead technical advisor for the switching at every ballpark.
+  decision: DWDM transport with 400G WAN links between the headquarters and the core sites, and one standard, qualified switch design for all 30 ballparks.
+  result: The design gives the new headquarters 3.2 Tbps of redundant connectivity (6.4 Tbps in total) to the core sites. Ballpark switching supports replay and transmission for about 2,430 regular-season games a year.
+
+- tag: Security · NAC
+  scale: competitive win
+  title: Network access control for OT and IoT devices
+  problem: A large global logistics customer needed network access control that could identify OT and IoT devices (PLCs, handheld scanners, label printers, PoE cameras) without disrupting sensitive equipment.
+  role: Built and ran the evaluation lab, testing Arista AGNI against two established competitors.
+  decision: Passive-only profiling for sensitive PLCs, with VLAN segmentation and 802.1X/MAB policy defined for every device class.
+  result: The customer selected Arista's solution over Forescout and Aruba ClearPass.

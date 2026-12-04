@@ -2,31 +2,45 @@
 layout: default
 ---
 <div class="wrap" id="top">
-  <div class="hero">
-    <div>
-      <p class="eyebrow">Network architecture · Broadcast networks · AI infrastructure</p>
-      <h1>Aman Shah</h1>
-      <p class="lede">I design the networks behind live television and large compute clusters: SMPTE ST 2110 media fabrics with precision timing, and scale-out Ethernet for GPU deployments. Over eleven years at Arista Networks I have led architecture for some of the largest IP broadcast facilities in the United States.</p>
-    </div>
-    <div>
-      <div class="ruler" aria-hidden="true"></div>
-      <dl class="facts">
-        <dt>Role</dt><dd>Technical Lead, Arista Networks</dd>
-        <dt>Since</dt><dd>2015</dd>
-        <dt>Based</dt><dd>New York metro area</dd>
-        <dt>Field</dt><dd>SMPTE ST 2110 · PTP · AI fabrics</dd>
-        <dt>Email</dt><dd><a href="mailto:shahaman1211@gmail.com">shahaman1211@gmail.com</a></dd>
-        <dt>ORCID</dt><dd><a href="https://orcid.org/0009-0009-8628-4465">0009-0009-8628-4465</a></dd>
-        <dt>GitHub</dt><dd><a href="https://github.com/Amanshah91">github.com/Amanshah91</a></dd>
-        <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/shahaman">linkedin.com/in/shahaman</a></dd>
-        <dt>Tech Times</dt><dd><a href="https://www.techtimes.com/reporters/aman-shah">Author page</a></dd>
-        <dt>NAB Show</dt><dd><a href="https://www.nabshow.com/speaker/aman-shah/">Speaker profile</a></dd>
-      </dl>
-    </div>
-  </div>
 
-  <section class="block">
-    <div class="shead"><h2>Focus areas</h2></div>
+  <header class="hero">
+    <div class="monitor">
+      <div class="osd" aria-hidden="true">
+        <span class="osd-cam">CAM 1</span>
+        <span class="osd-live"><i></i>On air</span>
+        <span class="osd-fmt">ST 2110 · PTP locked</span>
+        <span class="osd-loc">NYC</span>
+        <span class="osd-tc">TC <b id="tc">00:00:00:00</b></span>
+      </div>
+      <div class="monitor-body">
+        <p class="eyebrow">Network architecture · Broadcast · AI infrastructure</p>
+        <h1>Aman<br>Shah.</h1>
+        <p class="role-line">Technical Lead, Arista Networks · Broadcast network architect · IEEE Senior Member</p>
+        <p class="lede">I design the networks behind live television and large compute clusters: SMPTE ST 2110 media fabrics with precision timing, and scale-out Ethernet for GPU deployments. Over eleven years at Arista Networks I have led architecture for some of the largest IP broadcast facilities in the United States.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="mailto:shahaman1211@gmail.com">Get in touch &rarr;</a>
+          <a class="btn" href="#work">See the projects &darr;</a>
+        </div>
+        <ul class="creds-line">
+          <li>IEEE Senior Member</li>
+          <li>Speaker, SMPTE PTP Bootcamp, NAB Show New York</li>
+          <li>Panelist, 2026 SVG Summit</li>
+          <li>Author, Tech Times</li>
+        </ul>
+      </div>
+      <span class="safe tl" aria-hidden="true"></span><span class="safe tr" aria-hidden="true"></span><span class="safe bl" aria-hidden="true"></span><span class="safe br" aria-hidden="true"></span>
+    </div>
+
+    <div class="mv" aria-label="At a glance">
+      <div class="mv-tile"><b>11+</b><span>Years at Arista Networks</span><em>SRC 1</em></div>
+      <div class="mv-tile"><b>~1,000</b><span>Switches in the largest ST 2110 facility I led</span><em>SRC 2</em></div>
+      <div class="mv-tile"><b>30</b><span>League ballparks on one switching design</span><em>SRC 3</em></div>
+      <div class="mv-tile"><b>6.4 Tbps</b><span>DWDM capacity designed between sites</span><em>SRC 4</em></div>
+    </div>
+  </header>
+
+  <section class="block" id="about">
+    <div class="shead"><span class="num">01</span><div><p class="kicker">Focus areas</p><h2>Fluent in fabrics, timing and the control room.</h2></div></div>
     <div class="chips">
       <span>SMPTE ST 2110</span>
       <span>PTP / SMPTE ST 2059-2</span>
@@ -45,35 +59,31 @@ layout: default
     </div>
   </section>
 
-  <section class="block" id="tools">
-    <div class="shead"><h2>Tools and technologies</h2><p>What I design with and work in day to day</p></div>
-    <div class="tools">
-      {% for t in site.data.tools %}
-      <div><h3>{{ t.group }}</h3><p>{% for i in t.items %}{{ i }}{% unless forloop.last %}<span aria-hidden="true"> · </span>{% endunless %}{% endfor %}</p></div>
+  <section class="block" id="work">
+    <div class="shead"><span class="num">02</span><div><p class="kicker">Projects</p><h2>Case studies.</h2></div><p class="note">Customers are described without names</p></div>
+    <div class="cases">
+      {% for p in site.data.projects %}
+      <article class="case">
+        <div class="case-top"><span class="tag">{{ p.tag }}</span><span class="scale">{{ p.scale }}</span></div>
+        <h3>{{ p.title }}</h3>
+        <dl>
+          <dt>Problem</dt><dd>{{ p.problem }}</dd>
+          <dt>My role</dt><dd>{{ p.role }}</dd>
+          <dt>Key decision</dt><dd>{{ p.decision }}</dd>
+          <dt>Result</dt><dd class="res">{{ p.result }}</dd>
+        </dl>
+      </article>
       {% endfor %}
     </div>
   </section>
 
-  {% if site.posts.size > 0 %}
-  <section class="block" id="writing">
-    <div class="shead"><h2>Writing</h2><p>{{ site.posts.size }} published</p></div>
-    <ul class="rows">
-      {% for p in site.posts %}
-      <li class="row">
-        <span class="when">{{ p.date | date: "%b %-d, %Y" }}</span>
-        <div>
-          <h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
-          {% if p.summary %}<p class="sum">{{ p.summary }}</p>{% endif %}
-          {% if p.venue %}<p class="sub">Originally published in {{ p.venue }}</p>{% endif %}
-        </div>
-      </li>
-      {% endfor %}
-    </ul>
+  <section class="block" id="experience">
+    <div class="shead"><span class="num">03</span><div><p class="kicker">Professional experience</p><h2>Eleven years at Arista Networks.</h2></div><p class="note"><a href="{{ '/experience/' | relative_url }}">Full professional experience &rarr;</a></p></div>
+    {% include experience.html collapsed="yes" %}
   </section>
-  {% endif %}
 
   <section class="block" id="speaking">
-    <div class="shead"><h2>Speaking</h2><p>Conference sessions and technical training</p></div>
+    <div class="shead"><span class="num">04</span><div><p class="kicker">Speaking</p><h2>On stage and in the training room.</h2></div></div>
     <ul class="rows">
       {% for t in site.data.speaking %}
       <li class="row">
@@ -93,7 +103,7 @@ layout: default
   {% assign pubs = site.data.pubs | where_exp: "u", "u.kind != 'Talk'" %}
   {% if pubs.size > 0 %}
   <section class="block" id="publications">
-    <div class="shead"><h2>Published material</h2><p>Bylined work in professional venues</p></div>
+    <div class="shead"><span class="num">05</span><div><p class="kicker">Published material</p><h2>On the record.</h2></div><p class="note">Bylined work in professional venues</p></div>
     <ul class="rows">
       {% for u in pubs %}
       <li class="row">
@@ -110,37 +120,26 @@ layout: default
   </section>
   {% endif %}
 
-  <section class="block" id="work">
-    <div class="shead"><h2>Projects</h2><p>Customers are described without names</p></div>
-    <div class="grid2">
-      <article class="card">
-        <p class="label">Broadcast · about 1,000 switches</p>
-        <h3>National broadcast news headquarters</h3>
-        <p class="role"><span>Role</span> Lead network architect</p>
-        <p>Lead network architect for two years on a new New York headquarters: the ST 2110 media network with red/blue ST 2022-7 redundancy and PTP timing, plus the data center and campus networks, across studios, control rooms and production spaces.</p>
-      </article>
-      <article class="card">
-        <p class="label">Broadcast · migration</p>
-        <h3>Cable news move from SDI to IP</h3>
-        <p class="role"><span>Role</span> Lead network architect</p>
-        <p>Led the network side of a 24/7 cable news network’s migration from SDI to an IP production plant, keeping the channel on air through cutover.</p>
-      </article>
-      <article class="card">
-        <p class="label">Sports · 800G · WAN</p>
-        <h3>Sports network headquarters and league venues</h3>
-        <p class="role"><span>Role</span> DWDM designer and lead technical advisor</p>
-        <p>Architecture for a sports network’s headquarters move: campus, 800G ST 2110 fabric and DWDM/400G WAN contribution, with replay switching across 30 ballparks.</p>
-      </article>
-      <article class="card">
-        <p class="label">Data center · AI</p>
-        <h3>Data center and AI fabrics</h3>
-        <p>Data centers with 100G storage backbones for global insurers, networks for New York City agencies, and scale-out Ethernet for customer GPU and CPU clusters.</p>
-      </article>
-    </div>
+  {% if site.posts.size > 0 %}
+  <section class="block" id="writing">
+    <div class="shead"><span class="num">&mdash;</span><div><p class="kicker">Writing</p><h2>Notes from the field.</h2></div><p class="note">{{ site.posts.size }} published</p></div>
+    <ul class="rows">
+      {% for p in site.posts %}
+      <li class="row">
+        <span class="when">{{ p.date | date: "%b %-d, %Y" }}</span>
+        <div>
+          <h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
+          {% if p.summary %}<p class="sum">{{ p.summary }}</p>{% endif %}
+          {% if p.venue %}<p class="sub">Originally published in {{ p.venue }}</p>{% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
   </section>
+  {% endif %}
 
   <section class="block" id="milestones">
-    <div class="shead"><h2>Milestones</h2><p>Year by year since {{ site.data.milestones.last.year }}</p></div>
+    <div class="shead"><span class="num">06</span><div><p class="kicker">Milestones</p><h2>Year by year since {{ site.data.milestones.last.year }}.</h2></div></div>
     <div class="ms-filter" role="group" aria-label="Filter milestones">
       <button type="button" data-kind="all" aria-pressed="true">All</button>
       {% assign kinds = "Career,Project,Speaking,Recognition,Certification,Writing,Academic,Education" | split: "," %}
@@ -188,13 +187,17 @@ layout: default
     </script>
   </section>
 
-  <section class="block" id="experience">
-    <div class="shead"><h2>Professional experience</h2><p><a href="{{ '/experience/' | relative_url }}">Full professional experience &rarr;</a></p></div>
-    {% include experience.html collapsed="yes" %}
+  <section class="block" id="tools">
+    <div class="shead"><span class="num">07</span><div><p class="kicker">Tools and technologies</p><h2>What I design with, day to day.</h2></div></div>
+    <div class="tools">
+      {% for t in site.data.tools %}
+      <div><h3>{{ t.group }}</h3><p>{% for i in t.items %}{{ i }}{% unless forloop.last %}<span aria-hidden="true"> · </span>{% endunless %}{% endfor %}</p></div>
+      {% endfor %}
+    </div>
   </section>
 
-  <section class="block">
-    <div class="shead"><h2>Education, certifications and memberships</h2></div>
+  <section class="block" id="credentials">
+    <div class="shead"><span class="num">08</span><div><p class="kicker">Education, certifications and memberships</p><h2>Credentials.</h2></div></div>
     <div class="creds">
       <div class="cred-group">
         <h3>Education</h3>
@@ -222,4 +225,41 @@ layout: default
       </div>
     </div>
   </section>
+
+  <section class="block" id="contact">
+    <div class="shead"><span class="num">09</span><div><p class="kicker">Contact</p><h2>Let's talk networks.</h2></div></div>
+    <div class="contact">
+      <div class="contact-main">
+        <p class="contact-lede">For speaking, writing, review or architecture conversations, email is best.</p>
+        <a class="btn btn-primary" href="mailto:shahaman1211@gmail.com">shahaman1211@gmail.com &rarr;</a>
+      </div>
+      <dl class="facts">
+        <dt>Role</dt><dd>Technical Lead, Arista Networks</dd>
+        <dt>Based</dt><dd>New York metro area</dd>
+        <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/shahaman">linkedin.com/in/shahaman</a></dd>
+        <dt>GitHub</dt><dd><a href="https://github.com/Amanshah91">github.com/Amanshah91</a></dd>
+        <dt>ORCID</dt><dd><a href="https://orcid.org/0009-0009-8628-4465">0009-0009-8628-4465</a></dd>
+        <dt>Tech Times</dt><dd><a href="https://www.techtimes.com/reporters/aman-shah">Author page</a></dd>
+        <dt>NAB Show</dt><dd><a href="https://www.nabshow.com/speaker/aman-shah/">Speaker profile</a></dd>
+        <dt>SVG Summit</dt><dd><a href="https://events.sportsvideo.org/2026-svg-summit/speaker/aman-shah/">Speaker profile</a></dd>
+      </dl>
+    </div>
+  </section>
 </div>
+
+<script>
+(function(){
+  /* Running SMPTE-style timecode from the visitor's clock, New York time, 30 frames per second */
+  var el=document.getElementById('tc'); if(!el) return;
+  var fmt;
+  try{ fmt=new Intl.DateTimeFormat('en-GB',{timeZone:'America/New_York',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}); }catch(e){ fmt=null; }
+  function pad(n){return (n<10?'0':'')+n}
+  function tick(){
+    var d=new Date(), hms=fmt?fmt.format(d):[pad(d.getHours()),pad(d.getMinutes()),pad(d.getSeconds())].join(':');
+    el.textContent=hms+':'+pad(Math.floor(d.getMilliseconds()/1000*30));
+  }
+  tick();
+  var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  setInterval(tick, still?1000:1000/30);
+})();
+</script>
