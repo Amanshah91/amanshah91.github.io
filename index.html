@@ -93,7 +93,7 @@ layout: default
   {% assign pubs = site.data.pubs | where_exp: "u", "u.kind != 'Talk'" %}
   {% if pubs.size > 0 %}
   <section class="block" id="publications">
-    <div class="shead"><h2>Publications</h2><p>Bylined work in professional venues</p></div>
+    <div class="shead"><h2>Published material</h2><p>Bylined work in professional venues</p></div>
     <ul class="rows">
       {% for u in pubs %}
       <li class="row">
