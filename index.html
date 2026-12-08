@@ -83,13 +83,25 @@ layout: default
     </div>
   </section>
 
+  <section class="block" id="awards">
+    <div class="shead"><span class="num">03</span><div><p class="kicker">Awards and achievements</p><h2>Recognized at Arista Networks.</h2></div><p class="note">Company awards for multi-million-dollar results</p></div>
+    <div class="awards">
+      {% for a in site.data.awards %}
+      <figure class="award">
+        <a href="{{ '/assets/img/awards/' | append: a.img | relative_url }}"><img src="{{ '/assets/img/awards/' | append: a.img | relative_url }}" alt="{{ a.title }} award{% if a.year != "" %}, {{ a.year }}{% endif %}" width="800" height="1000" loading="lazy"></a>
+        <figcaption><span class="award-year">{% if a.year != "" %}{{ a.year }}{% else %}&mdash;{% endif %}</span><span class="award-t">{{ a.title }}</span><span class="award-d">{{ a.detail }}</span></figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </section>
+
   <section class="block" id="experience">
-    <div class="shead"><span class="num">03</span><div><p class="kicker">Professional experience</p><h2>Eleven years at Arista Networks.</h2></div><p class="note"><a href="{{ '/experience/' | relative_url }}">Full professional experience &rarr;</a></p></div>
+    <div class="shead"><span class="num">04</span><div><p class="kicker">Professional experience</p><h2>Eleven years at Arista Networks.</h2></div><p class="note"><a href="{{ '/experience/' | relative_url }}">Full professional experience &rarr;</a></p></div>
     {% include experience.html collapsed="yes" %}
   </section>
 
   <section class="block" id="speaking">
-    <div class="shead"><span class="num">04</span><div><p class="kicker">Speaking</p><h2>On stage and in the training room.</h2></div></div>
+    <div class="shead"><span class="num">05</span><div><p class="kicker">Speaking</p><h2>On stage and in the training room.</h2></div></div>
     <ul class="rows">
       {% for t in site.data.speaking %}
       <li class="row">
@@ -109,7 +121,7 @@ layout: default
   {% assign pubs = site.data.pubs | where_exp: "u", "u.kind != 'Talk'" %}
   {% if pubs.size > 0 %}
   <section class="block" id="publications">
-    <div class="shead"><span class="num">05</span><div><p class="kicker">Published material</p><h2>On the record.</h2></div><p class="note">Bylined work in professional venues</p></div>
+    <div class="shead"><span class="num">06</span><div><p class="kicker">Published material</p><h2>On the record.</h2></div><p class="note">Bylined work in professional venues</p></div>
     <ul class="rows">
       {% for u in pubs %}
       <li class="row">
@@ -145,7 +157,7 @@ layout: default
   {% endif %}
 
   <section class="block" id="milestones">
-    <div class="shead"><span class="num">06</span><div><p class="kicker">Milestones</p><h2>Year by year since {{ site.data.milestones.last.year }}.</h2></div></div>
+    <div class="shead"><span class="num">07</span><div><p class="kicker">Milestones</p><h2>Year by year since {{ site.data.milestones.last.year }}.</h2></div></div>
     <div class="ms-filter" role="group" aria-label="Filter milestones">
       <button type="button" data-kind="all" aria-pressed="true">All</button>
       {% assign kinds = "Career,Project,Speaking,Recognition,Certification,Writing,Academic,Education" | split: "," %}
@@ -194,7 +206,7 @@ layout: default
   </section>
 
   <section class="block" id="tools">
-    <div class="shead"><span class="num">07</span><div><p class="kicker">Tools and technologies</p><h2>What I design with, day to day.</h2></div></div>
+    <div class="shead"><span class="num">08</span><div><p class="kicker">Tools and technologies</p><h2>What I design with, day to day.</h2></div></div>
     <div class="tools">
       {% for t in site.data.tools %}
       <div><h3>{{ t.group }}</h3><p>{% for i in t.items %}{{ i }}{% unless forloop.last %}<span aria-hidden="true"> · </span>{% endunless %}{% endfor %}</p></div>
@@ -203,7 +215,7 @@ layout: default
   </section>
 
   <section class="block" id="credentials">
-    <div class="shead"><span class="num">08</span><div><p class="kicker">Education, certifications and memberships</p><h2>Credentials.</h2></div></div>
+    <div class="shead"><span class="num">09</span><div><p class="kicker">Education, certifications and memberships</p><h2>Credentials.</h2></div></div>
     <div class="creds">
       <div class="cred-group">
         <h3>Education</h3>
@@ -233,7 +245,7 @@ layout: default
   </section>
 
   <section class="block" id="contact">
-    <div class="shead"><span class="num">09</span><div><p class="kicker">Contact</p><h2>Let's talk networks.</h2></div></div>
+    <div class="shead"><span class="num">10</span><div><p class="kicker">Contact</p><h2>Let's talk networks.</h2></div></div>
     <div class="contact">
       <div class="contact-main">
         <p class="contact-lede">For speaking, writing, review or architecture conversations, email is best.</p>

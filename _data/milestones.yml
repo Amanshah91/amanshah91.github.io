@@ -17,9 +17,17 @@
     - kind: Project
       text: Architect for a sports network's headquarters move, including DWDM with 400G WAN links and replay switching across 30 ballparks
 
+- year: "2025"
+  era: lead
+  items:
+    - kind: Recognition
+      text: "Named US Enterprise Services \"Mega-Deal\" Champion, Arista Networks"
+
 - year: "2024"
   era: lead
   items:
+    - kind: Recognition
+      text: "Arista Networks $30M Club and $20M Club awards"
     - kind: Project
       text: Designed the office campus network for a New York City water-supply agency
 
@@ -34,6 +42,8 @@
 - year: "2022"
   era: lead
   items:
+    - kind: Recognition
+      text: "Arista U.S. Enterprise Champion Award, Top Performer"
     - kind: Project
       text: Advised an international broadcaster on its ST 2110 and PTP design, later deployed in its Philippines data center and U.S. facilities
 
@@ -46,6 +56,12 @@
       text: Promoted to Technical Lead, Arista Networks
     - kind: Project
       text: Lead architect for two data centers for a New York City water-supply agency, in Queens and at its upstate reservoirs
+
+- year: "2018"
+  era: se
+  items:
+    - kind: Recognition
+      text: "Arista $10+ Million Achievement Award, for essential contribution to the company's 2018 success"
 
 - year: "2017"
   era: se

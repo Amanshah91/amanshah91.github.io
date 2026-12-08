@@ -294,3 +294,16 @@ section.block{padding-block:56px;border-top:1px solid var(--line)}
   .monitor-body{grid-template-columns:1fr}
   .feed{max-width:260px;grid-row:1}
 }
+
+/* awards gallery */
+.awards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.award{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#000;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+.award:hover{border-color:#2F3B48;transform:translateY(-2px)}
+.award a{display:block;line-height:0}
+.award img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.award figcaption{display:grid;gap:3px;padding:14px 16px 16px;background:linear-gradient(180deg,var(--surface),var(--bg-2));border-top:1px solid var(--line);flex:1}
+.award-year{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--amber)}
+.award-t{font-weight:700;font-size:15.5px;line-height:1.3;color:var(--ink)}
+.award-d{font-size:13px;color:var(--ink-3)}
+@media (max-width:860px){.awards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.awards{grid-template-columns:1fr}}
