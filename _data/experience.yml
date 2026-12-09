@@ -28,11 +28,14 @@
 - title: Advanced Services Engineer
   org: Arista Networks
   dates: 2015 – 2017
-  summary: Post-sales engineering for strategic financial services and enterprise accounts.
+  summary: Year-long headquarters rotation, then post-sales engineering for strategic financial services and enterprise accounts.
   points:
+  - Joined Arista in August 2015 as the first new-graduate hire on its sales team, and spent a year at the company's Santa Clara headquarters rotating through four engineering teams before returning to New York.
+  - 'Proof of concept team (3 months): built customer proof-of-concept labs, owned test plans end to end, and learned which platforms fit which data center designs. Supported major CloudVision proof-of-concept engagements for a large financial information company in the United Kingdom and a major European sports broadcaster.'
+  - 'Technical support, TAC (3 months): worked live customer cases on Arista''s support line, learning structured, tiered troubleshooting, from where to start when a customer calls through to root cause.'
+  - 'System test team (3 months): worked on the automated test beds that validate new hardware platforms and EOS releases before they reach customers, including how features interact on different switch silicon. Built and validated VXLAN routing and bridging test beds for an EOS release on low-latency and deep-buffer platforms.'
+  - 'Software development team: worked with the CloudVision engineers, the foundation for later becoming the New York region''s CloudVision subject-matter expert.'
   - Dedicated post-sales engineer for strategic financial services and enterprise accounts, including low-latency trading environments.
   - Helped customers design and configure their data center networks, including integration with other vendors' equipment, and validated each deployment by testing traffic flows and endpoint connectivity.
   - Owned technical escalations and root-cause analysis, planned software upgrades, and reviewed customer architectures for performance and resilience.
-  - Worked with Arista's system test team at its Santa Clara headquarters to build and validate VXLAN routing and bridging test beds for an EOS software release, on low-latency and deep-buffer switch platforms.
-  - Deployed Arista's CloudVision management platform for a large financial information company's proof of concept in the United Kingdom.
   - Built virtual EOS (vEOS) automation test beds that the team adopted for its own testing.

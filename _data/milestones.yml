@@ -73,13 +73,21 @@
     - kind: Project
       text: "First pre-sales win: broke in at a global insurance and data analytics company with a data center design, after a proof of concept in California; the initial deal was close to $3 million"
 
+- year: "2016"
+  era: ase
+  items:
+    - kind: Career
+      text: Completed the headquarters rotation across Arista's proof-of-concept, technical support (TAC), system test and CloudVision software teams, then returned to the New York team
+    - kind: Project
+      text: Supported major CloudVision proof-of-concept engagements for a large financial information company in the UK and a major European sports broadcaster
+
 - year: "2015"
   era: ase
   items:
     - kind: Certification
       text: Earned Cisco CCNA (Cisco Certified Network Associate) and CCNP (Cisco Certified Network Professional) certifications
     - kind: Career
-      text: Joined Arista Networks as an Advanced Services Engineer (August)
+      text: Joined Arista Networks in August as an Advanced Services Engineer, the first new-graduate hire on its sales team, and began a year-long training rotation at the Santa Clara headquarters
     - kind: Education
       text: M.S. Electrical Engineering, New York University Tandon School of Engineering
 
