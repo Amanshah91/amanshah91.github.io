@@ -64,6 +64,8 @@
       text: "Arista $10+ Million Achievement Award, for essential contribution to the company's 2018 success"
     - kind: Speaking
       text: Presented the global insurance data center win on an Arista sales call
+    - kind: Speaking
+      text: Presented Arista CloudVision at Arista's Cloud Builder event in New York
 
 - year: "2017"
   era: se

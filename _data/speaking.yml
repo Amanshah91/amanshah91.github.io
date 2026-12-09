@@ -42,3 +42,11 @@
       url: https://www.nabshow.com/new-york/education/smpte-bootcamp-precision-timing-for-st-2110/
     - label: Speaker profile
       url: https://www.nabshow.com/speaker/aman-shah/
+
+- date: "2018"
+  title: Arista CloudVision
+  kind: Presentation
+  event: Arista Cloud Builder event
+  place: New York, NY
+  note: Presented Arista CloudVision, the company's network automation and management platform, to customers at Arista's Cloud Builder event in New York.
+  url:
