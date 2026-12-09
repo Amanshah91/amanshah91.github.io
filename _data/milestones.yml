@@ -62,12 +62,16 @@
   items:
     - kind: Recognition
       text: "Arista $10+ Million Achievement Award, for essential contribution to the company's 2018 success"
+    - kind: Speaking
+      text: Presented the global insurance data center win on an Arista sales call
 
 - year: "2017"
   era: se
   items:
     - kind: Career
-      text: Promoted to Systems Engineer, owning enterprise and public-sector accounts pre- and post-sale
+      text: Moved from post-sales Advanced Services Engineer to pre-sales Systems Engineer, owning enterprise and public-sector accounts
+    - kind: Project
+      text: "First pre-sales win: broke in at a global insurance and data analytics company with a data center design, after a proof of concept in California; the initial deal was close to $3 million"
 
 - year: "2015"
   era: ase
