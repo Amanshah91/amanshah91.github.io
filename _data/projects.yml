@@ -3,7 +3,7 @@
 
 - tag: ST 2110
   scale: about 1,000 switches
-  dates: 2021 – 2023 · live late 2023
+  dates: 2021 – present · live late 2023
   title: National broadcast news headquarters
   problem: Uncompressed live video over IP needs lossless multicast and precise timing across an entire facility. At this scale, any packet loss, congestion or timing drift is visible on air during national broadcasts.
   role: Arista's lead network architect for the media network, the data center and the campus, leading daily design reviews with the customer's broadcast engineering team.
