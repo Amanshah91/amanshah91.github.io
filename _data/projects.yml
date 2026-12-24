@@ -35,4 +35,4 @@
   problem: A large global logistics customer needed network access control that could identify OT and IoT devices (PLCs, handheld scanners, label printers, PoE cameras) without disrupting sensitive equipment.
   role: Built and ran the evaluation lab, testing Arista AGNI against two established competitors.
   decision: Passive-only profiling for sensitive PLCs, with VLAN segmentation and 802.1X/MAB policy defined for every device class.
-  result: The customer selected Arista's solution over Forescout and Aruba ClearPass.
+  result: The evaluation is in progress. The lab was demonstrated to the customer in 2026, with Arista AGNI tested side by side against Forescout and Aruba ClearPass.
