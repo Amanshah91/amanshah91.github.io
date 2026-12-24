@@ -16,12 +16,12 @@
       text: Led an SMPTE ST 2110 best-practices training for engineering teams from all MLB clubs at the 2026 MLB Tech Summit, Miami
     - kind: Speaking
       text: Co-presented "Designing PTP Networks for Scale, Resilience, and Failover" at the SMPTE PTP Bootcamp, NAB Show New York
-    - kind: Project
-      text: Architect for a sports network's headquarters move, including DWDM with 400G WAN links and replay switching across 30 ballparks
 
 - year: "2025"
   era: lead
   items:
+    - kind: Project
+      text: Began as architect on a major U.S. sports network's headquarters move, including DWDM with 400G WAN links and replay switching across 30 ballparks
     - kind: Recognition
       text: Named Arista Customer Engineering of the Quarter for designing the IPTV network for a major U.S. media company's new Los Angeles corporate office
     - kind: Recognition

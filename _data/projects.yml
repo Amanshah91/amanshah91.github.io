@@ -1,5 +1,5 @@
 # Project case studies on the home page. Customers stay unnamed.
-# Fields: tag, scale, title, problem, role, decision, result
+# Fields: tag, scale, dates (optional), title, problem, role, decision, result
 
 - tag: ST 2110
   scale: about 1,000 switches
@@ -19,6 +19,7 @@
 
 - tag: Optical · 400G
   scale: 30 ballparks
+  dates: 2025 – present
   title: Sports network headquarters and league venues
   problem: Live production between a new headquarters and the league's core sites needs very high bandwidth, low latency and redundancy over metro distances, and replay feeds must arrive reliably from 30 venues during live games.
   role: Designed the DWDM optical transport, and serve as lead technical advisor for the switching at every ballpark.

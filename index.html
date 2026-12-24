@@ -73,6 +73,7 @@ layout: default
       <article class="case">
         <div class="case-top"><span class="tag">{{ p.tag }}</span><span class="scale">{{ p.scale }}</span></div>
         <h3>{{ p.title }}</h3>
+        {% if p.dates %}<p class="case-dates">{{ p.dates }}</p>{% endif %}
         <dl>
           <dt>Problem</dt><dd>{{ p.problem }}</dd>
           <dt>My role</dt><dd>{{ p.role }}</dd>
