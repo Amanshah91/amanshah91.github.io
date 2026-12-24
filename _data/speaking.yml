@@ -51,6 +51,11 @@
   event: Arista automation workshop
   place: Washington, DC
   note: Automation technical lead and host of Arista's network automation workshop for federal customers in Washington, DC.
+  points:
+    - "Repeatable, auditable change: every configuration generated from version-controlled source, with a clear record of who changed what and when"
+    - "Network as code with Arista Validated Designs (AVD) and Ansible for consistent builds across sites"
+    - "CloudVision change control, configuration compliance and software-image management across the fleet"
+    - "Pre-deployment validation with Batfish, so changes are checked before they touch mission networks"
   url:
 
 - date: "2023"
@@ -59,6 +64,11 @@
   event: Arista automation workshop
   place: New York, NY
   note: Automation technical lead and host of Arista's network automation workshop for customers across the New York tri-state region, with about 80 to 100 registered customers.
+  points:
+    - "Why automate: moving from box-by-box CLI changes to repeatable, version-controlled network configuration"
+    - "Network as code: Arista Validated Designs (AVD) and Ansible to generate full EVPN/VXLAN data center and campus configurations from a few structured data files"
+    - "Deploying safely: CloudVision change control and Arista eAPI for pushing, checking and rolling back changes"
+    - "CI/CD for the network: NetBox as the source of truth and Batfish to validate every change before it reaches production"
   url:
 
 - date: "2018"
