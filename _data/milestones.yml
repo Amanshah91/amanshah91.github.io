@@ -40,6 +40,8 @@
 - year: "2023"
   era: lead
   items:
+    - kind: Project
+      text: "The national broadcaster's new New York headquarters network went live at the end of the year: data center, campus and an ST 2110 media network of about 1,000 switches"
     - kind: Speaking
       text: "Hosted, as automation technical lead, Arista's network automation workshop for New York tri-state customers, with about 80 to 100 registered customers"
     - kind: Certification
@@ -58,6 +60,8 @@
 - year: "2021"
   era: lead
   items:
+    - kind: Project
+      text: "Began as lead network architect for a national broadcaster's new New York headquarters"
     - kind: Certification
       text: "Earned ACE: L5 (Arista Cloud Engineer: Level 5) and ACE: L2 (Arista Cloud Engineer: Level 2) certifications"
     - kind: Career
