@@ -45,6 +45,22 @@
     - label: Speaker profile
       url: https://www.nabshow.com/speaker/aman-shah/
 
+- date: "2024"
+  title: Network automation workshop for federal customers
+  kind: Workshop
+  event: Arista automation workshop
+  place: Federal customers
+  note: Automation technical lead and host of Arista's network automation workshop for federal customers.
+  url:
+
+- date: "2023"
+  title: Network automation workshop for tri-state customers
+  kind: Workshop
+  event: Arista automation workshop
+  place: New York, NY
+  note: Automation technical lead and host of Arista's network automation workshop for customers across the New York tri-state region, with about 80 to 100 registered customers.
+  url:
+
 - date: "2018"
   title: Arista CloudVision
   kind: Presentation

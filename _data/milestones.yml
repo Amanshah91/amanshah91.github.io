@@ -28,6 +28,8 @@
 - year: "2024"
   era: lead
   items:
+    - kind: Speaking
+      text: "Hosted, as automation technical lead, Arista's network automation workshop for federal customers"
     - kind: Recognition
       text: "Arista Networks $30M Club and $20M Club awards"
     - kind: Project
@@ -36,6 +38,8 @@
 - year: "2023"
   era: lead
   items:
+    - kind: Speaking
+      text: "Hosted, as automation technical lead, Arista's network automation workshop for New York tri-state customers, with about 80 to 100 registered customers"
     - kind: Certification
       text: "Earned ACE: L6 (Arista Cloud Engineer: Level 6) and ACE: L7 (Arista Cloud Engineer: Level 7) certifications"
     - kind: Project
