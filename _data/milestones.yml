@@ -6,6 +6,8 @@
 - year: "2026"
   era: lead
   items:
+    - kind: Project
+      text: "Demonstrated the network access control evaluation for a large global logistics customer, testing Arista AGNI against Forescout and Aruba ClearPass on OT and IoT devices"
     - kind: Speaking
       text: "Panelist, \"Understanding the Media eXchange Layer\", 2026 SVG Summit Live Production Workshop, New York (December 15)"
     - kind: Recognition
@@ -20,6 +22,8 @@
 - year: "2025"
   era: lead
   items:
+    - kind: Project
+      text: "Began a network access control evaluation for a large global logistics customer, building the lab to profile OT and IoT devices"
     - kind: Project
       text: Began as architect on a major U.S. sports network's headquarters move, including DWDM with 400G WAN links and replay switching across 30 ballparks
     - kind: Recognition

@@ -29,7 +29,8 @@
   result: The design gives the new headquarters 3.2 Tbps of redundant connectivity (6.4 Tbps in total) to the core sites. Ballpark switching supports replay and transmission for about 2,430 regular-season games a year.
 
 - tag: Security · NAC
-  scale: competitive win
+  scale: competitive evaluation
+  dates: Oct 2025 – present · demo 2026
   title: Network access control for OT and IoT devices
   problem: A large global logistics customer needed network access control that could identify OT and IoT devices (PLCs, handheld scanners, label printers, PoE cameras) without disrupting sensitive equipment.
   role: Built and ran the evaluation lab, testing Arista AGNI against two established competitors.
