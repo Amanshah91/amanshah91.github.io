@@ -67,4 +67,9 @@
   event: Arista Cloud Builder event
   place: New York, NY
   note: "As the New York team's CloudVision subject-matter expert, presented Arista CloudVision, the company's network automation and management platform, to customers at Arista's Cloud Builder event in New York. The talk drew on CloudVision deployments for multiple customers in the region."
+  points:
+    - "Network-wide automation: one place to provision, configure and upgrade every switch, replacing box-by-box CLI work across offices and data centers"
+    - "Safer changes: change control with pre-checks, approvals and one-step rollback, so enterprise teams can change the network with less risk to production"
+    - "Real-time visibility: streaming telemetry and a full history of network state, so issues can be traced to what changed and when, instead of relying on periodic polling"
+    - "Compliance and consistency: configuration and software-image compliance across the fleet, helping regulated New York enterprises such as financial services firms meet audit requirements"
   url:
