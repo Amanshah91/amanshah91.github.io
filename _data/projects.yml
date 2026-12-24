@@ -12,6 +12,7 @@
 
 - tag: SDI to IP
   scale: 24/7 live news
+  dates: 2023 – present · delivered in phases
   title: Cable news move from SDI to IP
   problem: A 24/7 live news operation had to move production from SDI to SMPTE ST 2110 with little to no impact on air, and the new IP systems had to be as reliable as the SDI they replaced.
   role: Arista's lead network architect for the migration, designing the IP media network and its integration with existing systems through planning and cutover.

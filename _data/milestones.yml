@@ -30,6 +30,8 @@
 - year: "2024"
   era: lead
   items:
+    - kind: Project
+      text: The first IP studios from the cable news migration carried the network's 2024 U.S. presidential election coverage, with on-site engineering support
     - kind: Speaking
       text: "Hosted, as automation technical lead, Arista's network automation workshop for federal customers in Washington, DC"
     - kind: Recognition
@@ -40,6 +42,8 @@
 - year: "2023"
   era: lead
   items:
+    - kind: Project
+      text: Began as lead architect for a leading U.S. cable news network's phased move from SDI to SMPTE ST 2110
     - kind: Project
       text: "The national broadcaster's new New York headquarters network went live at the end of the year: data center, campus and an ST 2110 media network of about 1,000 switches"
     - kind: Speaking

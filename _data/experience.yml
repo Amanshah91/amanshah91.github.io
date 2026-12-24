@@ -6,7 +6,7 @@
   summary: Architecture lead for broadcast, sports, public-sector and AI networking customers.
   points:
   - 'Lead network architect for a national broadcaster''s new New York headquarters: data center, campus and SMPTE ST 2110 media network of about 1,000 switches, carried from design through go-live at the end of 2023, with ongoing work since.'
-  - Lead architect for a leading U.S. cable news network's move from SDI to SMPTE ST 2110, upgrading live broadcast systems to IP. Designed its CI/CD automation pipeline, with NetBox as the source of truth, Ansible and CloudVision for configuration and switch management, and Batfish for automated validation; provided engineering support during 2024 presidential election coverage.
+  - Lead architect since 2023 for a leading U.S. cable news network's phased move from SDI to SMPTE ST 2110, upgrading live broadcast systems to IP. Designed its CI/CD automation pipeline, with NetBox as the source of truth, Ansible and CloudVision for configuration and switch management, and Batfish for automated validation; provided engineering support during 2024 presidential election coverage.
   - 'Architect for a sports network''s headquarters move: designed the DWDM system with 400G WAN links to its core sites, alongside an 800G ST 2110 media network and a wired and wireless PoE campus. Lead technical advisor for the switching used for video replay and transmission at all 30 league ballparks.'
   - Designed the IPTV network for a major U.S. media company's new Los Angeles corporate office, work that earned Arista's Customer Engineering of the Quarter award (2025).
   - Advised an international broadcaster on its ST 2110 and PTP design, which it implemented in its Philippines data center and U.S. facilities.
