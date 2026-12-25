@@ -76,11 +76,11 @@
   kind: Training
   event: Arista Virtual Test Drive
   place: Online
-  note: Conducted several sessions of Arista's weekly Virtual Test Drive series for customers during COVID, technical discussions on wired and wireless network design paired with hands-on lab exercises.
+  note: "Conducted sessions of Arista's weekly Virtual Test Drive series, which replaced on-site Test Drives during COVID. Each session drew about 80 to 100 registered customers, who learned Arista products hands-on by building their own labs on Arista EOS (Extensible Operating System)."
   points:
-    - "L3 leaf/spine design and deployment, and EVPN/VXLAN"
-    - "Data center interconnect and edge routing, and segmentation for secure networking"
-    - "Campus networking and CloudVision for network-wide automation and management"
+    - "Foundations: multi-chassis link aggregation (MLAG) and Layer 3 routing with BGP and OSPF"
+    - "Overlays: EVPN and VXLAN, with each attendee building a small leaf-spine data center in the virtual lab"
+    - "Beyond the data center: interconnect and edge routing, segmentation for secure networking, campus networking and CloudVision"
   url: https://solutions.arista.com/2020-10-vatds-est-0
   links:
     - label: Series registration page

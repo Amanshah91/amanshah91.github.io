@@ -81,7 +81,7 @@
   era: se
   items:
     - kind: Speaking
-      text: Conducted sessions of Arista's Virtual Test Drive series for customers (October to December), with hands-on labs on data center, campus and CloudVision
+      text: Conducted sessions of Arista's Virtual Test Drive series (October to December), each with about 80 to 100 registered customers building leaf-spine labs on Arista EOS
     - kind: Project
       text: Led the creation of about 30 CloudVision video tutorials, one for every major feature, so customers could train remotely during COVID; the series was published on Arista's EOS Central
     - kind: Recognition
