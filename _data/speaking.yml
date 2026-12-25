@@ -71,6 +71,21 @@
     - "CI/CD for the network: NetBox as the source of truth and Batfish to validate every change before it reaches production"
   url:
 
+- date: Oct – Dec 2020
+  title: Virtual Arista Test Drive series
+  kind: Training
+  event: Arista Virtual Test Drive
+  place: Online
+  note: Conducted several sessions of Arista's weekly Virtual Test Drive series for customers during COVID, technical discussions on wired and wireless network design paired with hands-on lab exercises.
+  points:
+    - "L3 leaf/spine design and deployment, and EVPN/VXLAN"
+    - "Data center interconnect and edge routing, and segmentation for secure networking"
+    - "Campus networking and CloudVision for network-wide automation and management"
+  url: https://solutions.arista.com/2020-10-vatds-est-0
+  links:
+    - label: Series registration page
+      url: https://solutions.arista.com/2020-10-vatds-est-0
+
 - date: "2018"
   title: Arista CloudVision
   kind: Presentation

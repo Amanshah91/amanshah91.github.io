@@ -80,6 +80,8 @@
 - year: "2020"
   era: se
   items:
+    - kind: Speaking
+      text: Conducted sessions of Arista's Virtual Test Drive series for customers (October to December), with hands-on labs on data center, campus and CloudVision
     - kind: Project
       text: Led the creation of about 30 CloudVision video tutorials, one for every major feature, so customers could train remotely during COVID; the series was published on Arista's EOS Central
     - kind: Recognition
